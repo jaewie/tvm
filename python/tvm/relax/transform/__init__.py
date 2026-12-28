@@ -87,6 +87,7 @@ from .transform import (
 )
 
 from .attach_external_modules import AttachExternModules
+from .convert_conv2d_to_winograd import ConvertConv2DToWinograd
 from .fast_math import FastMathTransform
 from .fuse_transpose_matmul import FuseTransposeMatmul
 from .ipc_allreduce_rewrite import IPCAllReduceRewrite
